@@ -1,0 +1,16 @@
+{
+  "envId": "enterprise-compliance-as-dbb776f",
+  "functionRoot": "cloudfunctions",
+  "functions": [
+    {
+      "name": "retirement-age-api",
+      "dir": "cloudfunctions/retirement-age-api",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 10,
+      "memorySize": 256,
+      "isHTTP": true,
+      "ignore": [".DS_Store", "*.log"]
+    }
+  ]
+}
