@@ -27,6 +27,14 @@ npm run dev
 - 静态托管路径：`/retirement-age-calculator/`
 - GitHub Pages 版本不调用计算接口；CloudBase 版本仍保留现有资源。
 
+## 上海医疗期自动计算器
+
+- 本地文件：`public/medical-period/index.html`
+- CloudBase 静态托管路径：`/medical-period/index.html`
+- GitHub Pages：<https://annagong02.github.io/retirement-age-calculator/medical-period/>
+- CloudBase 备用网址：<https://enterprise-compliance-as-dbb776f-1321838969.tcloudbaseapp.com/medical-period/>
+- 该工具为纯静态单页，所有计算均在浏览器本地完成，不使用数据库、登录或后端服务。
+
 ## 政策来源
 
 - [全国人大常委会关于实施渐进式延迟法定退休年龄的决定及国务院办法](https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202501/t20250102_3979012.html)
